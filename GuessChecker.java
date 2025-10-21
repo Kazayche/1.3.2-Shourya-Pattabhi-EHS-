@@ -60,7 +60,7 @@ public class GuessChecker
     int userGuess = 0;
     boolean validGuess = false;
     
-    while (!validGuess)
+    while (!validGuess) //basically saying until the user guess is wrong it will run the below code
     {
       System.out.print("Guess a 4-digit number from 1000 to 9999 with no duplicate digits: ");
       userGuess = sc.nextInt();
